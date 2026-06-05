@@ -1,0 +1,6 @@
+[submodule "Sluglets"]
+	path = Sluglets
+	url = git@github.com:nsgaither/Sluglet.git
+[submodule "SlugSoC"]
+	path = SlugSoC
+	url = git@github.com:nsgaither/SLUGSoC.git
